@@ -1,0 +1,5 @@
+bs4
+transformers
+sentence_transformers
+requests
+selenium webdriver-manager
