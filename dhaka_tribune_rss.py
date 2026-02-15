@@ -15,7 +15,7 @@ BASE = "https://www.dhakatribune.com"
 START_URL = "https://www.dhakatribune.com/latest"  # change if needed
 OUT_FILE = "output.json"
 
-CLICK_TIMES = 5
+CLICK_TIMES = 50
 WAIT_TIME = 2
 
 

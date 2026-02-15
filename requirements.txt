@@ -3,3 +3,7 @@ transformers
 sentence_transformers
 requests
 selenium webdriver-manager
+lxml
+transformers sentencepiece torch
+spacy stanza
+
